@@ -92,9 +92,9 @@ import { route } from '../../i18n';
         <td>Hasta que Google Play indique que ya no hay compra (por ejemplo, tras un reembolso), borres los datos de la app o la desinstales. No se envía y no se incluye en las copias de seguridad.</td>
       </tr>
       <tr>
-        <td>Eventos de la oferta y de la compra de BlindNote Plus (sección 5) e ingresos de la compra (producto, importe y moneda) que Google Play envía a Google Analytics por la integración entre ambos. <strong>Solo si has aceptado las estadísticas.</strong></td>
+        <td>Eventos de la oferta y de la compra de BlindNote Plus (sección 5) <strong>Solo si has aceptado las estadísticas.</strong> Además, ingresos de la compra (producto, importe y moneda) que Google Play envía a Google Analytics por la integración entre ambos [PENDIENTE DE VERIFICAR: si llegan solo con las estadísticas aceptadas; no publicar sin comprobarlo].</td>
         <td>Saber cuántas compras hay y cuánto se factura, y mejorar la oferta.</td>
-        <td><strong>Tu consentimiento</strong> (art. 6.1.a). Sin él no se envía nada a Analytics por la compra.</td>
+        <td><strong>Tu consentimiento</strong> (art. 6.1.a). Sin él la app no envía eventos de la compra a Analytics. [PENDIENTE DE VERIFICAR: base jurídica de los ingresos que envía Google Play.]</td>
         <td>{BLINDNOTE_ANALYTICS_RETENTION.es} para los datos asociados a identificadores. Los totales sin identificadores pueden conservarse más tiempo.</td>
       </tr>
       <tr>
@@ -190,7 +190,7 @@ import { route } from '../../i18n';
   <ul>
     <li><strong>Google Analytics para Firebase y Firebase Crashlytics:</strong> según las condiciones de Google, Google actúa como <strong>encargado del tratamiento</strong> en nuestro nombre; ver las <a href="https://firebase.google.com/terms/data-processing-terms" rel="noopener">condiciones de tratamiento de datos de Firebase</a> (<a href="https://firebase.google.com/support/privacy" rel="noopener">privacidad en Firebase</a>).</li>
     <li><strong>Google AdMob y User Messaging Platform:</strong> según las condiciones de Google, para la personalización de anuncios Google actúa como <strong>responsable independiente</strong>; ver sus <a href="https://business.safety.google/controllerterms/" rel="noopener">condiciones de responsable a responsable de la UE</a> y la <a href="https://policies.google.com/privacy" rel="noopener">política de privacidad de Google</a>.</li>
-    <li><strong>Google Play (compras):</strong> si compras BlindNote Plus, Google Play es el vendedor y trata el pago y los datos de facturación con <a href="https://policies.google.com/privacy" rel="noopener">su propia política de privacidad</a>. No recibimos tus datos de pago. La integración de Google Play con Firebase envía a Analytics los ingresos de la compra solo de quienes han aceptado las estadísticas.</li>
+    <li><strong>Google Play (compras):</strong> si compras BlindNote Plus, Google Play es el vendedor y trata el pago y los datos de facturación con <a href="https://policies.google.com/privacy" rel="noopener">su propia política de privacidad</a>. No recibimos tus datos de pago. La integración de Google Play con Firebase puede enviar a Analytics los ingresos de la compra. [PENDIENTE DE VERIFICAR: si solo de quienes han aceptado las estadísticas.]</li>
   </ul>
   <p>Si nos escribes, el correo pasa además por estos servicios:</p>
   <ul>
