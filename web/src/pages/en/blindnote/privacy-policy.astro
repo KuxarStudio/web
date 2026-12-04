@@ -18,7 +18,7 @@ import { route } from '../../../i18n';
   title="BlindNote Privacy Policy | Kuxar Studio"
   heading="BlindNote Privacy Policy"
   description="Privacy policy of the BlindNote app: what stays on your phone, AdMob ads, optional Firebase statistics, legal basis, retention periods and your rights."
-  updated="4 December 2026"
+  updated="[FECHA]"
 >
   <p>This policy explains what data is processed by <strong>BlindNote</strong>, the Android music quiz where you pass the phone around in turns to guess the artist, title and year of the song playing in Spotify. We wrote it to be understood: if anything is unclear, write to us.</p>
 
@@ -30,6 +30,7 @@ import { route } from '../../../i18n';
     <li>The app shows Google AdMob ads. Personalised ads are only shown with your consent where the law requires it.</li>
     <li>If you want to play a paid theme, you can choose to watch a rewarded ad that unlocks it for 24 hours. The free themes do not need it.</li>
     <li>Usage statistics and crash reports are off until you accept them.</li>
+    <li>If you buy BlindNote Plus, Google Play handles the payment: BlindNote never sees your card or payment details.</li>
   </ul>
 
   <h2>1. Data controller</h2>
@@ -86,6 +87,18 @@ import { route } from '../../../i18n';
         <td>{BLINDNOTE_ANALYTICS_RETENTION.en} for data linked to identifiers. Totals without identifiers may be kept longer.</td>
       </tr>
       <tr>
+        <td>BlindNote Plus purchase (purchase history). The payment and its data are processed by <strong>Google Play</strong>. On your phone, BlindNote stores the signed receipt that Google Play provides (product and order identifiers, date, purchase state and token) and its signature. <strong>Only on your phone.</strong></td>
+        <td>Making BlindNote Plus work, also offline, and checking on the phone that the purchase is valid.</td>
+        <td>Provision of the service you bought (art. 6.1.b).</td>
+        <td>Until Google Play says there is no longer a purchase (for example, after a refund), you clear the app's data or uninstall it. It is not sent anywhere and not included in backups.</td>
+      </tr>
+      <tr>
+        <td>BlindNote Plus offer and purchase events (section 5) and purchase revenue (product, amount and currency) that Google Play sends to Google Analytics through the integration between them. <strong>Only if you accepted statistics.</strong></td>
+        <td>Knowing how many purchases there are and how much is billed, and improving the offer.</td>
+        <td><strong>Your consent</strong> (art. 6.1.a). Without it nothing about the purchase is sent to Analytics.</td>
+        <td>{BLINDNOTE_ANALYTICS_RETENTION.en} for data linked to identifiers. Totals without identifiers may be kept longer.</td>
+      </tr>
+      <tr>
         <td>Crash reports (Firebase Crashlytics): technical state of the app and device at the time of the crash, model, system, version and random installation and session identifiers.</td>
         <td>Detect and fix crashes.</td>
         <td><strong>Your consent</strong> (Art. 6(1)(a)). Only sent if you accept.</td>
@@ -114,6 +127,7 @@ import { route } from '../../../i18n';
     <li><strong>Player names and scores.</strong> While a game is unfinished, they are saved in the app's private storage so that it can be resumed if Android closes the app. They are deleted when the game ends or is abandoned, when you choose «Start another» or, if you do not resume it within 24 hours, the next time you open the app. They are never sent or copied to another device.</li>
     <li><strong>Installed apps.</strong> BlindNote checks whether the Spotify app is installed. It does not look for any other app and does not send the result.</li>
     <li><strong>Settings and unlocked themes.</strong> Your settings and the time when each paid theme's unlock expires are stored in the app's private storage and are not moved to another device through backups.</li>
+    <li><strong>BlindNote Plus purchase.</strong> Google Play tells the app whether your Google account owns the purchase, and the app checks Google's digital signature on the phone, with no server of ours. So that Plus keeps working offline, the signed receipt from Google Play is stored in the app's private storage. It does not leave the phone, is not included in backups and is deleted when Google Play says there is no longer a purchase, when you clear the app's data or when you uninstall it. If Google Play does not answer, Plus stays active based on what is stored. With Plus active the app does not load ads or show the ads consent message; your choice about statistics does not change.</li>
   </ul>
   <p><strong>Spotify.</strong> To play you need the Spotify app installed on your phone. It is your own, independent app, not a provider of ours: BlindNote does not play music, does not use Spotify's sign-in, SDK or API, has no access to your account and receives no data from Spotify over the internet. When you open a playlist you move to the Spotify app, which has <a href="https://www.spotify.com/legal/privacy-policy/" rel="noopener">its own privacy policy</a>.</p>
 
@@ -140,6 +154,14 @@ import { route } from '../../../i18n';
       <tr><td><code>reward_ad_dismissed</code></td><td>The ad was closed before the end</td><td>Theme</td></tr>
       <tr><td><code>reward_ad_unavailable</code></td><td>No ad was available</td><td>Theme and reason (not loaded, no consent or failed to show)</td></tr>
       <tr><td><code>premium_theme_started</code></td><td>A game started with a paid theme</td><td>Theme and how it was unlocked</td></tr>
+      <tr><td><code>plus_offer_shown</code></td><td>The BlindNote Plus offer was shown</td><td>Where (theme lock or Settings)</td></tr>
+      <tr><td><code>plus_purchase_started</code></td><td>The purchase was started</td><td>Where (lock or Settings)</td></tr>
+      <tr><td><code>plus_purchased</code></td><td>Purchase completed</td><td>No parameters added by the app</td></tr>
+      <tr><td><code>plus_purchase_cancelled</code></td><td>Purchase cancelled</td><td>No parameters added by the app</td></tr>
+      <tr><td><code>plus_purchase_pending</code></td><td>Payment still pending</td><td>No parameters added by the app</td></tr>
+      <tr><td><code>plus_purchase_failed</code></td><td>The purchase failed</td><td>Google Play error code</td></tr>
+      <tr><td><code>plus_restored</code></td><td>Purchase restored</td><td>No parameters added by the app</td></tr>
+      <tr><td><code>plus_signature_invalid</code></td><td>A purchase signature was not valid</td><td>No parameters added by the app</td></tr>
     </tbody>
   </table>
   <p>Google Analytics also records <strong>automatic events</strong>, for example: first open, session start, time of use, screen shown, app or system update, data cleared, app removed, app crash and ad activity. The <a href="https://support.google.com/analytics/answer/9234069" rel="noopener">full list</a> is on Google's website. Analytics adds the technical data in section 3 to every event.</p>
@@ -169,6 +191,7 @@ import { route } from '../../../i18n';
   <ul>
     <li><strong>Google Analytics for Firebase and Firebase Crashlytics:</strong> according to Google's terms, Google acts as a <strong>processor</strong> on our behalf; see the <a href="https://firebase.google.com/terms/data-processing-terms" rel="noopener">Firebase data processing terms</a> (<a href="https://firebase.google.com/support/privacy" rel="noopener">privacy in Firebase</a>).</li>
     <li><strong>Google AdMob and User Messaging Platform:</strong> according to Google's terms, for ad personalisation Google acts as an <strong>independent controller</strong>; see its <a href="https://business.safety.google/controllerterms/" rel="noopener">EU controller-controller terms</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google privacy policy</a>.</li>
+    <li><strong>Google Play (purchases):</strong> if you buy BlindNote Plus, Google Play is the seller and processes the payment and billing data under <a href="https://policies.google.com/privacy" rel="noopener">its own privacy policy</a>. We do not receive your payment details. The Google Play integration with Firebase sends the purchase revenue to Analytics only for people who accepted statistics.</li>
   </ul>
   <p>If you write to us, the email also goes through these services:</p>
   <ul>
