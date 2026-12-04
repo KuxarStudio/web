@@ -18,7 +18,7 @@ import { route } from '../../../i18n';
   title="BlindNote Privacy Policy | Kuxar Studio"
   heading="BlindNote Privacy Policy"
   description="Privacy policy of the BlindNote app: what stays on your phone, AdMob ads, optional Firebase statistics, legal basis, retention periods and your rights."
-  updated="27 November 2026"
+  updated="4 December 2026"
 >
   <p>This policy explains what data is processed by <strong>BlindNote</strong>, the Android music quiz where you pass the phone around in turns to guess the artist, title and year of the song playing in Spotify. We wrote it to be understood: if anything is unclear, write to us.</p>
 
@@ -28,6 +28,7 @@ import { route } from '../../../i18n';
     <li>Notification access is only used to see and control the music in the Spotify app. BlindNote does not read, store or send your notifications.</li>
     <li>The songs being played and the players' names never leave your phone.</li>
     <li>The app shows Google AdMob ads. Personalised ads are only shown with your consent where the law requires it.</li>
+    <li>If you want to play a paid theme, you can choose to watch a rewarded ad that unlocks it for 24 hours. The free themes do not need it.</li>
     <li>Usage statistics and crash reports are off until you accept them.</li>
   </ul>
 
@@ -38,6 +39,7 @@ import { route } from '../../../i18n';
   <ul>
     <li><strong>Needed:</strong> having the Spotify app installed and granting BlindNote notification access. Without that access the game cannot run, because BlindNote cannot see or control the song being played.</li>
     <li><strong>Optional: usage statistics and crash reports.</strong> If you decline them, the app works exactly the same; we just no longer learn how it is used and what crashes it has.</li>
+    <li><strong>Optional: watching an ad to unlock a paid theme.</strong> It is only shown if you ask for it, and it unlocks that theme for 24 hours. If you do not watch it, you can keep playing the free themes.</li>
     <li><strong>Optional: personalised ads.</strong> If you decline them, you can keep playing; Google may show you non-personalised ads (if your consent choices allow it) or limited ads, or none.</li>
   </ul>
 
@@ -60,7 +62,7 @@ import { route } from '../../../i18n';
         <td>While a game is unfinished, they are saved in the app's private storage so that it can be resumed if Android closes the app. They are deleted when the game ends or is abandoned, when you choose «Start another» or, if you do not resume it within 24 hours, the next time you open the app. They are never sent or copied to another device.</td>
       </tr>
       <tr>
-        <td>Settings: your answer about the statistics and the language. <strong>Only on your phone.</strong></td>
+        <td>Settings: your answer about the statistics and the language, and until when each paid theme is unlocked. <strong>Only on your phone.</strong></td>
         <td>Remember your preferences.</td>
         <td>Provision of the service (Art. 6(1)(b)) and legal obligation to respect your decision about the statistics (Art. 6(1)(c)).</td>
         <td>Until you change the decision, clear the app's data or uninstall it. Not included in backups.</td>
@@ -73,7 +75,7 @@ import { route } from '../../../i18n';
       </tr>
       <tr>
         <td>Ad data (Google AdMob): IP address (from which an approximate location can be inferred), interactions with the app and the ads, diagnostic and performance data, Android advertising ID and app set ID.</td>
-        <td>Show an ad before the result of a game to fund the app, measure it and prevent fraud.</td>
+        <td>Show an ad before the result of a game and, when you ask for it, a rewarded ad that unlocks a paid theme for 24 hours; fund the app, measure the ads and prevent fraud.</td>
         <td>Personalised ads: <strong>your consent</strong> (Art. 6(1)(a)). <a href="https://support.google.com/admob/answer/7676680" rel="noopener">Non-personalised ads</a>: they may use device identifiers or cookies, so they are only requested when your consent choices allow it (your consent to storing or accessing information on the device). <a href="https://support.google.com/admob/answer/10105530" rel="noopener">Limited ads</a>, if you do not give that consent: legitimate interest (Art. 6(1)(f)), according to Google. Even if you refuse personalisation, limited ads may use local storage or cookies to detect fraud and abuse, as <a href="https://support.google.com/admob/answer/10105530" rel="noopener">Google</a> describes.</td>
         <td>Under <a href="https://policies.google.com/technologies/retention" rel="noopener">Google's retention policy</a>.</td>
       </tr>
@@ -111,7 +113,7 @@ import { route } from '../../../i18n';
     <li><strong>Song being played.</strong> During a game, BlindNote sees the title, artist and identifier of the song playing in Spotify and compares them with a list included in the app itself. They are only used in the phone's memory: they are not stored, not sent and not part of the statistics. To avoid repeating songs when an unfinished game is resumed, the app saves with it which songs from its list have already come up, and this is deleted together with the game.</li>
     <li><strong>Player names and scores.</strong> While a game is unfinished, they are saved in the app's private storage so that it can be resumed if Android closes the app. They are deleted when the game ends or is abandoned, when you choose «Start another» or, if you do not resume it within 24 hours, the next time you open the app. They are never sent or copied to another device.</li>
     <li><strong>Installed apps.</strong> BlindNote checks whether the Spotify app is installed. It does not look for any other app and does not send the result.</li>
-    <li><strong>Settings.</strong> They are stored in the app's private storage and are not moved to another device through backups.</li>
+    <li><strong>Settings and unlocked themes.</strong> Your settings and the time when each paid theme's unlock expires are stored in the app's private storage and are not moved to another device through backups.</li>
   </ul>
   <p><strong>Spotify.</strong> To play you need the Spotify app installed on your phone. It is your own, independent app, not a provider of ours: BlindNote does not play music, does not use Spotify's sign-in, SDK or API, has no access to your account and receives no data from Spotify over the internet. When you open a playlist you move to the Spotify app, which has <a href="https://www.spotify.com/legal/privacy-policy/" rel="noopener">its own privacy policy</a>.</p>
 
@@ -132,6 +134,12 @@ import { route } from '../../../i18n';
       <tr><td><code>unknown_song</code></td><td>A song outside the theme was played</td><td>No parameters added by the app</td></tr>
       <tr><td><code>prepare_failed</code></td><td>The music could not be prepared</td><td>No parameters added by the app</td></tr>
       <tr><td><code>ad_detected</code></td><td>Spotify played something classified as an ad or without a recognised track identifier</td><td>No parameters added by the app</td></tr>
+      <tr><td><code>premium_locked_shown</code></td><td>A locked paid theme was tapped</td><td>Theme</td></tr>
+      <tr><td><code>reward_ad_requested</code></td><td>The ad to unlock it was requested</td><td>Theme</td></tr>
+      <tr><td><code>reward_ad_earned</code></td><td>The ad was watched and the theme was unlocked</td><td>Theme</td></tr>
+      <tr><td><code>reward_ad_dismissed</code></td><td>The ad was closed before the end</td><td>Theme</td></tr>
+      <tr><td><code>reward_ad_unavailable</code></td><td>No ad was available</td><td>Theme and reason (not loaded, no consent or failed to show)</td></tr>
+      <tr><td><code>premium_theme_started</code></td><td>A game started with a paid theme</td><td>Theme and how it was unlocked</td></tr>
     </tbody>
   </table>
   <p>Google Analytics also records <strong>automatic events</strong>, for example: first open, session start, time of use, screen shown, app or system update, data cleared, app removed, app crash and ad activity. The <a href="https://support.google.com/analytics/answer/9234069" rel="noopener">full list</a> is on Google's website. Analytics adds the technical data in section 3 to every event.</p>
@@ -146,7 +154,7 @@ import { route } from '../../../i18n';
   <p>Withdrawing consent does not affect processing carried out before.</p>
 
   <h2>6. Ads and the consent message</h2>
-  <p>BlindNote may show one full-screen ad before the result of a game, using Google Mobile Ads (AdMob).</p>
+  <p>BlindNote may show one full-screen ad before the result of a game and, only if you ask for it, a rewarded ad to unlock a paid theme for 24 hours. Both use Google Mobile Ads (AdMob) and follow the same consent rules. If no rewarded ad is available (for example, offline or without consent), the theme is not unlocked.</p>
   <ul>
     <li><strong>Consent.</strong> When the app opens, Google's consent tool (User Messaging Platform) connects to Google to find out whether you have to be asked in your country, and stores your answer on the phone.</li>
     <li><strong>When ads are requested.</strong> Each time you open the app, BlindNote refreshes your situation with that tool and only requests ads if the tool authorises it: if you have already answered the message, even if your answer was to refuse, or if you do not have to be asked. If your answer is needed and you have not given it yet, no ad is requested. If the refresh fails (for example, with no connection) or the message cannot be loaded or shown, <strong>the decision the tool stored in an earlier session may be reused</strong>; if it stored none, no ads are requested.</li>
