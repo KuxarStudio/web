@@ -34,7 +34,7 @@ import { route } from '../../i18n';
 
   <h2>Solicitud por correo electrónico</h2>
   <p>Si quieres que pidamos a Google la eliminación de los datos de Firebase o AdMob, o ejercer cualquier otro derecho, escríbenos:</p>
-  <p><a class="btn btn-primary" href={`mailto:${LEGAL_EMAIL}?subject=Solicitud de eliminación de datos BlindNote`}>Solicitar eliminación</a></p>
+  <p><a class="btn btn-primary" href={`mailto:${LEGAL_EMAIL}?subject=${encodeURIComponent('Solicitud de eliminación de datos BlindNote')}`}>Solicitar eliminación</a></p>
   <p><strong>{LEGAL_EMAIL}</strong></p>
   <p>Te respondemos en un plazo máximo de {BLINDNOTE_DELETION_TERM.es}. Como no hay cuentas ni sabemos quién usa la app, es posible que no podamos relacionar contigo los datos que conserva Google; si es así, te lo diremos y te indicaremos las opciones de arriba. Conservamos tu correo {BLINDNOTE_REQUEST_RETENTION.es}.</p>
 
