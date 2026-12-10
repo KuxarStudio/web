@@ -54,7 +54,7 @@ export const blindnote: Record<Lang, BlindNoteCopy> = {
     ],
     themesHeading: 'Temáticas',
     themes: ['500 Leyendas', 'Rock de Estadio', 'Reggaetón de Siempre', 'Global Hits', 'Pop Español'],
-    extraThemesNote: 'Además, 8 temáticas extra que se desbloquean durante 24 horas viendo un anuncio:',
+    extraThemesNote: 'Además, 8 temáticas extra: cada una se desbloquea durante 24 horas viendo un anuncio.',
     extraThemes: ['Para cantar en el coche', 'Disney en español', 'Disney en inglés', 'Dance y EDM', 'Éxitos de los 2010', 'K-pop', 'Pop latino', 'Rap y hip hop'],
     sections: [
       {
@@ -83,7 +83,7 @@ export const blindnote: Record<Lang, BlindNoteCopy> = {
         id: 'gratis',
         q: '¿BlindNote es gratis?',
         a: [
-          'Sí. No tiene compras ni registro: se financia con anuncios, como mucho uno antes del resultado de cada partida. Las 8 temáticas extra se desbloquean gratis durante 24 horas viendo un anuncio, solo si tú quieres. Las estadísticas de uso son opcionales y están apagadas hasta que las aceptas.',
+          'Sí. No tiene compras ni registro: se financia con anuncios, como mucho uno antes del resultado de cada partida. Cada una de las 8 temáticas extra se desbloquea durante 24 horas viendo un anuncio, solo si tú quieres. Las estadísticas de uso son opcionales y están apagadas hasta que las aceptas.',
         ],
       },
       {
@@ -128,7 +128,7 @@ export const blindnote: Record<Lang, BlindNoteCopy> = {
     ],
     themesHeading: 'Themes',
     themes: ['500 Legends', 'Stadium Rock', 'Reggaeton Classics', 'Global Hits', 'Spanish Pop'],
-    extraThemesNote: 'Plus 8 extra themes you unlock for 24 hours by watching an ad:',
+    extraThemesNote: 'Plus 8 extra themes: each one unlocks for 24 hours when you watch an ad.',
     extraThemes: ['Car Singalong', 'Disney in Spanish', 'Disney in English', 'Dance & EDM', '2010s Hits', 'K-pop', 'Latin pop', 'Rap & hip hop'],
     sections: [
       {
@@ -157,7 +157,7 @@ export const blindnote: Record<Lang, BlindNoteCopy> = {
         id: 'free',
         q: 'Is BlindNote free?',
         a: [
-          'Yes. It has no purchases and no sign-up: it is funded by ads, at most one before the result of each game. The 8 extra themes unlock for free for 24 hours by watching an ad, only if you want to. Usage statistics are optional and off until you accept them.',
+          'Yes. It has no purchases and no sign-up: it is funded by ads, at most one before the result of each game. Each of the 8 extra themes unlocks for 24 hours when you watch an ad, only if you want to. Usage statistics are optional and off until you accept them.',
         ],
       },
       {

@@ -82,7 +82,7 @@ export default defineConfig({
       // Páginas legales de las apps (privacidad, condiciones) y solicitudes de borrado: accesibles por URL
       // (las pide Google Play) pero sin interés de búsqueda. Igual la página de
       // gracias del formulario (noindex).
-      filter: (page) => !/\/(privacy-policy|delete-account|terms)\/$|\/(privacidad|privacy)\/apps\/$|\/(gracias|thanks)\/$/.test(page),
+      filter: (page) => !/\/(privacy-policy|delete-account)\/$|\/(blindnote|kaku)\/terms\/$|\/(privacidad|privacy)\/apps\/$|\/(gracias|thanks)\/$/.test(page),
       // xhtml:link de hreflang: cada página con traducción enlaza a su par
       // (ver `pairs`). x-default apunta a la versión en español.
       serialize(item) {

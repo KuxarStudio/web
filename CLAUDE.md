@@ -100,7 +100,7 @@ stack único para todo el estudio — pregunta si no está confirmado aquí.
   diseñado para pantalla táctil."
 - **Kaku!** — App de aprendizaje · **Flutter/Dart** (NO Android/Kotlin nativo).
   "Hiragana, katakana y kanji con reconocimiento de trazos en tiempo real."
-- **BlindNote** — Juego · Próximamente · **Android nativo en Kotlin** (la versión
+- **BlindNote** — Juego · Disponible en Google Play · **Android nativo en Kotlin** (la versión
   Flutter/Dart anterior se sustituyó; actualizado 2026-11-26). Concurso musical
   de pasar el móvil por turnos: la música suena en la app de Spotify del jugador
   y BlindNote hace de árbitro. Sin cuentas, sin rankings, sin servidores propios,
