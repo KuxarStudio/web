@@ -83,7 +83,8 @@ export const blindnote: Record<Lang, BlindNoteCopy> = {
         id: 'gratis',
         q: '¿BlindNote es gratis?',
         a: [
-          'Sí. No tiene compras ni registro: se financia con anuncios, como mucho uno antes del resultado de cada partida. Cada una de las 8 temáticas extra se desbloquea durante 24 horas viendo un anuncio, solo si tú quieres. Las estadísticas de uso son opcionales y están apagadas hasta que las aceptas.',
+          'Sí, y sin registro. Se financia con anuncios, como mucho uno antes del resultado de cada partida. Cada una de las 8 temáticas extra se desbloquea durante 24 horas viendo un anuncio, solo si tú quieres. Las estadísticas de uso son opcionales y están apagadas hasta que las aceptas.',
+          'Si lo prefieres, BlindNote Plus es una compra única dentro de la app: todas las temáticas, para siempre y sin anuncios.',
         ],
       },
       {
@@ -157,7 +158,8 @@ export const blindnote: Record<Lang, BlindNoteCopy> = {
         id: 'free',
         q: 'Is BlindNote free?',
         a: [
-          'Yes. It has no purchases and no sign-up: it is funded by ads, at most one before the result of each game. Each of the 8 extra themes unlocks for 24 hours when you watch an ad, only if you want to. Usage statistics are optional and off until you accept them.',
+          'Yes, and with no sign-up. It is funded by ads, at most one before the result of each game. Each of the 8 extra themes unlocks for 24 hours when you watch an ad, only if you want to. Usage statistics are optional and off until you accept them.',
+          'If you prefer, BlindNote Plus is a one-time in-app purchase: all themes, forever, with no ads.',
         ],
       },
       {
