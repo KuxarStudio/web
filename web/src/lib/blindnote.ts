@@ -1,12 +1,14 @@
 // Contenido de la ficha de BlindNote en cada idioma. Un solo sitio para el copy:
 // la página visible y el JSON-LD (FAQPage) salen de aquí, así nunca divergen.
 // Solo hechos de la app y de su ficha de Google Play (docs/play/ficha.md del repo
-// de la app). Mientras no haya enlace público de Play, BLINDNOTE_PLAY es null y
-// el botón dice «Próximamente».
+// de la app). Con BLINDNOTE_PLAY a null el botón diría «Próximamente».
 import { route, type Lang } from '../i18n';
 export type { Lang };
 
-export const BLINDNOTE_PLAY: Record<Lang, string> | null = null;
+export const BLINDNOTE_PLAY: Record<Lang, string> | null = {
+  es: 'https://play.google.com/store/apps/details?id=com.kuxarstudio.blindnote&hl=es',
+  en: 'https://play.google.com/store/apps/details?id=com.kuxarstudio.blindnote&hl=en',
+};
 
 export const blindnotePaths: Record<Lang, string> = { es: route('blindnote', 'es'), en: route('blindnote', 'en') };
 
@@ -22,6 +24,8 @@ export interface BlindNoteCopy {
   steps: { title: string; desc: string }[];
   themesHeading: string;
   themes: string[];
+  extraThemesNote: string;
+  extraThemes: string[];
   sections: { id: string; q: string; a: string[] }[];
   legalHeading: string;
   legalLinks: { label: string; href: string }[];
@@ -50,6 +54,8 @@ export const blindnote: Record<Lang, BlindNoteCopy> = {
     ],
     themesHeading: 'Temáticas',
     themes: ['500 Leyendas', 'Rock de Estadio', 'Reggaetón de Siempre', 'Global Hits', 'Pop Español'],
+    extraThemesNote: 'Además, 8 temáticas extra: cada una se desbloquea durante 24 horas viendo un anuncio.',
+    extraThemes: ['Para cantar en el coche', 'Disney en español', 'Disney en inglés', 'Dance y EDM', 'Éxitos de los 2010', 'K-pop', 'Pop latino', 'Rap y hip hop'],
     sections: [
       {
         id: 'que-es',
@@ -77,14 +83,14 @@ export const blindnote: Record<Lang, BlindNoteCopy> = {
         id: 'gratis',
         q: '¿BlindNote es gratis?',
         a: [
-          'Sí. No tiene compras ni registro: se financia con anuncios, como mucho uno antes del resultado de cada partida. Las estadísticas de uso son opcionales y están apagadas hasta que las aceptas.',
+          'Sí. No tiene compras ni registro: se financia con anuncios, como mucho uno antes del resultado de cada partida. Cada una de las 8 temáticas extra se desbloquea durante 24 horas viendo un anuncio, solo si tú quieres. Las estadísticas de uso son opcionales y están apagadas hasta que las aceptas.',
         ],
       },
       {
         id: 'donde',
         q: '¿Dónde puedo jugar?',
         a: [
-          'BlindNote es para Android y está en prueba cerrada en Google Play; pronto se podrá descargar en todo el mundo. Está en español, inglés y euskera, y es para personas de 16 años en adelante.',
+          'BlindNote es para Android y se descarga gratis en Google Play en todo el mundo. Está en 12 idiomas y es para personas de 16 años en adelante.',
           'Es para jugar en privado, en casa o con amigos: las condiciones de Spotify no permiten usarlo para poner música en bares, locales o eventos públicos.',
         ],
       },
@@ -122,6 +128,8 @@ export const blindnote: Record<Lang, BlindNoteCopy> = {
     ],
     themesHeading: 'Themes',
     themes: ['500 Legends', 'Stadium Rock', 'Reggaeton Classics', 'Global Hits', 'Spanish Pop'],
+    extraThemesNote: 'Plus 8 extra themes: each one unlocks for 24 hours when you watch an ad.',
+    extraThemes: ['Car Singalong', 'Disney in Spanish', 'Disney in English', 'Dance & EDM', '2010s Hits', 'K-pop', 'Latin pop', 'Rap & hip hop'],
     sections: [
       {
         id: 'what-is',
@@ -149,14 +157,14 @@ export const blindnote: Record<Lang, BlindNoteCopy> = {
         id: 'free',
         q: 'Is BlindNote free?',
         a: [
-          'Yes. It has no purchases and no sign-up: it is funded by ads, at most one before the result of each game. Usage statistics are optional and off until you accept them.',
+          'Yes. It has no purchases and no sign-up: it is funded by ads, at most one before the result of each game. Each of the 8 extra themes unlocks for 24 hours when you watch an ad, only if you want to. Usage statistics are optional and off until you accept them.',
         ],
       },
       {
         id: 'where',
         q: 'Where can I play?',
         a: [
-          'BlindNote is for Android and is in closed testing on Google Play; it will soon be available to download worldwide. It is in Spanish, English and Basque, and it is for ages 16 and up.',
+          'BlindNote is for Android and is a free download on Google Play worldwide. It is available in 12 languages and it is for ages 16 and up.',
           "It is for playing privately, at home or with friends: Spotify's terms do not allow using it to play music in bars, venues or public events.",
         ],
       },

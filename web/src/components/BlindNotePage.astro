@@ -52,7 +52,7 @@ const jsonLd = [
 ];
 const href = (p: string) => `${import.meta.env.BASE_URL}${p.replace(/^\//, '')}`;
 ---
-<BaseLayout title={copy.title} description={copy.description} lang={lang} routeKey="blindnote" jsonLd={jsonLd}>
+<BaseLayout title={copy.title} description={copy.description} lang={lang} routeKey="blindnote" ogImage={lang === 'en' ? 'og-blindnote-en.png' : 'og-blindnote.png'} jsonLd={jsonLd}>
   <Header lang={lang} routeKey="blindnote" />
   <main id="main">
     <section class="section page-top" aria-labelledby="blindnote-title">
@@ -88,6 +88,10 @@ const href = (p: string) => `${import.meta.env.BASE_URL}${p.replace(/^\//, '')}`
         <div class="section-head"><h2 id="tematicas-title">{copy.themesHeading}</h2></div>
         <ul class="kaku-points">
           {copy.themes.map((t) => (<li><b>{t}</b></li>))}
+        </ul>
+        <p class="kaku-answer" style="margin-top:24px">{copy.extraThemesNote}</p>
+        <ul class="kaku-points">
+          {copy.extraThemes.map((t) => (<li><b>{t}</b></li>))}
         </ul>
       </div>
     </section>
