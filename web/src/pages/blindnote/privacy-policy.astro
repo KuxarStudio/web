@@ -17,7 +17,7 @@ import { route } from '../../i18n';
   title="Política de Privacidad de BlindNote | Kuxar Studio"
   heading="Política de Privacidad de BlindNote"
   description="Política de privacidad de la app BlindNote: qué se queda en tu móvil, anuncios de AdMob, estadísticas opcionales de Firebase, base legal, plazos y tus derechos."
-  updated="4 de diciembre de 2026"
+  updated="12 de diciembre de 2026"
 >
   <p>Esta política explica qué datos trata <strong>BlindNote</strong>, el concurso musical para Android en el que os pasáis el móvil por turnos para adivinar el artista, el título y el año de la canción que suena en Spotify. La escribimos para que se entienda: si algo no está claro, escríbenos.</p>
 
@@ -29,6 +29,7 @@ import { route } from '../../i18n';
     <li>La app muestra anuncios de Google AdMob. Los anuncios personalizados solo se muestran con tu consentimiento donde la ley lo exige.</li>
     <li>Si quieres jugar una temática de pago, puedes elegir ver un anuncio con recompensa que la desbloquea durante 24 horas. Las temáticas gratis no lo necesitan.</li>
     <li>Las estadísticas de uso y los informes de fallos están apagados hasta que los aceptas.</li>
+    <li>Si compras BlindNote Plus, el pago lo gestiona Google Play: BlindNote nunca ve los datos de tu tarjeta ni de tu pago.</li>
   </ul>
 
   <h2>1. Responsable del tratamiento</h2>
@@ -85,6 +86,18 @@ import { route } from '../../i18n';
         <td>{BLINDNOTE_ANALYTICS_RETENTION.es} para los datos asociados a identificadores. Los totales sin identificadores pueden conservarse más tiempo.</td>
       </tr>
       <tr>
+        <td>Compra de BlindNote Plus (historial de compras). El pago y sus datos los trata <strong>Google Play</strong>. En tu móvil, BlindNote guarda el recibo firmado que entrega Google Play (identificador del producto y del pedido, fecha, estado y código de la compra) y su firma. <strong>Solo en tu móvil.</strong></td>
+        <td>Que BlindNote Plus funcione, también sin conexión, y comprobar en el móvil que la compra es válida.</td>
+        <td>Prestación del servicio que has comprado (art. 6.1.b).</td>
+        <td>Hasta que Google Play indique que ya no hay compra (por ejemplo, tras un reembolso), borres los datos de la app o la desinstales. No se envía y no se incluye en las copias de seguridad.</td>
+      </tr>
+      <tr>
+        <td>Eventos de la oferta y de la compra de BlindNote Plus (sección 5) <strong>Solo si has aceptado las estadísticas.</strong> Además, ingresos de la compra (producto, importe y moneda) que Google Play envía a Google Analytics por la integración entre ambos, también solo si has aceptado las estadísticas.</td>
+        <td>Saber cuántas compras hay y cuánto se factura, y mejorar la oferta.</td>
+        <td><strong>Tu consentimiento</strong> (art. 6.1.a). Sin él, Analytics está apagado en tu móvil y no se envían ni los eventos ni los ingresos de la compra.</td>
+        <td>{BLINDNOTE_ANALYTICS_RETENTION.es} para los datos asociados a identificadores. Los totales sin identificadores pueden conservarse más tiempo.</td>
+      </tr>
+      <tr>
         <td>Informes de fallos (Firebase Crashlytics): estado técnico de la app y del dispositivo en el momento del fallo, modelo, sistema, versión e identificadores aleatorios de instalación y de sesión.</td>
         <td>Detectar y corregir fallos.</td>
         <td><strong>Tu consentimiento</strong> (art. 6.1.a). Solo se envían si los aceptas.</td>
@@ -113,6 +126,7 @@ import { route } from '../../i18n';
     <li><strong>Nombres de los jugadores y puntuaciones.</strong> Mientras la partida está a medias, se guardan en el espacio privado de la app para poder retomarla si Android la cierra. Se borran al terminar o abandonar la partida, al elegir «Empezar otra» o, si no la retomas en 24 horas, la próxima vez que abres la app. Nunca se envían ni se copian a otro dispositivo.</li>
     <li><strong>Apps instaladas.</strong> BlindNote comprueba si la app de Spotify está instalada. No consulta ninguna otra app y no envía el resultado.</li>
     <li><strong>Ajustes y temáticas desbloqueadas.</strong> Tus ajustes y la hora a la que caduca el desbloqueo de cada temática de pago se guardan en el espacio privado de la app y no pasan a otro dispositivo con las copias de seguridad.</li>
+    <li><strong>Compra de BlindNote Plus.</strong> Google Play informa a la app de si tu cuenta de Google tiene la compra, y la app comprueba en el móvil la firma digital de Google, sin servidor nuestro. Para que Plus siga activo sin conexión se guarda en el espacio privado de la app el recibo firmado de Google Play. No sale del móvil, no se incluye en las copias de seguridad y se borra cuando Google Play indica que ya no hay compra, al borrar los datos de la app o al desinstalarla. Si Google Play no responde, se mantiene Plus con lo guardado. Con Plus activo la app no carga anuncios ni muestra el mensaje de consentimiento de anuncios; la decisión sobre las estadísticas no cambia.</li>
   </ul>
   <p><strong>Spotify.</strong> Para jugar necesitas la app de Spotify instalada en tu móvil. Es una app tuya e independiente, no un proveedor nuestro: BlindNote no reproduce música, no usa el inicio de sesión, el SDK ni la API de Spotify, no tiene acceso a tu cuenta y no recibe datos de Spotify por internet. Cuando abres una lista, pasas a la app de Spotify, que se rige por <a href="https://www.spotify.com/legal/privacy-policy/" rel="noopener">su propia política de privacidad</a>.</p>
 
@@ -139,6 +153,14 @@ import { route } from '../../i18n';
       <tr><td><code>reward_ad_dismissed</code></td><td>Se ha cerrado el anuncio antes de terminar</td><td>Temática</td></tr>
       <tr><td><code>reward_ad_unavailable</code></td><td>No había anuncio disponible</td><td>Temática y motivo (sin cargar, sin consentimiento o error al mostrarlo)</td></tr>
       <tr><td><code>premium_theme_started</code></td><td>Ha empezado una partida con una temática de pago</td><td>Temática y cómo se desbloqueó</td></tr>
+      <tr><td><code>plus_offer_shown</code></td><td>Se ha mostrado la oferta de BlindNote Plus</td><td>Dónde (candado de una temática o Ajustes)</td></tr>
+      <tr><td><code>plus_purchase_started</code></td><td>Se ha empezado la compra</td><td>Dónde (candado o Ajustes)</td></tr>
+      <tr><td><code>plus_purchased</code></td><td>Compra completada</td><td>Ningún parámetro añadido por la app</td></tr>
+      <tr><td><code>plus_purchase_cancelled</code></td><td>Compra cancelada</td><td>Ningún parámetro añadido por la app</td></tr>
+      <tr><td><code>plus_purchase_pending</code></td><td>Pago pendiente de completarse</td><td>Ningún parámetro añadido por la app</td></tr>
+      <tr><td><code>plus_purchase_failed</code></td><td>La compra ha fallado</td><td>Código de error de Google Play</td></tr>
+      <tr><td><code>plus_restored</code></td><td>Compra restaurada</td><td>Ningún parámetro añadido por la app</td></tr>
+      <tr><td><code>plus_signature_invalid</code></td><td>La firma de una compra no era válida</td><td>Ningún parámetro añadido por la app</td></tr>
     </tbody>
   </table>
   <p>Además, Google Analytics registra <strong>eventos automáticos</strong>, por ejemplo: primera apertura, inicio de sesión de uso, tiempo de uso, pantalla mostrada, actualización de la app o del sistema, borrado de datos, desinstalación, fallo de la app y actividad de los anuncios. La <a href="https://support.google.com/analytics/answer/9234069" rel="noopener">lista completa</a> está en la web de Google. Analytics añade a todos los eventos los datos técnicos de la sección 3.</p>
@@ -168,6 +190,7 @@ import { route } from '../../i18n';
   <ul>
     <li><strong>Google Analytics para Firebase y Firebase Crashlytics:</strong> según las condiciones de Google, Google actúa como <strong>encargado del tratamiento</strong> en nuestro nombre; ver las <a href="https://firebase.google.com/terms/data-processing-terms" rel="noopener">condiciones de tratamiento de datos de Firebase</a> (<a href="https://firebase.google.com/support/privacy" rel="noopener">privacidad en Firebase</a>).</li>
     <li><strong>Google AdMob y User Messaging Platform:</strong> según las condiciones de Google, para la personalización de anuncios Google actúa como <strong>responsable independiente</strong>; ver sus <a href="https://business.safety.google/controllerterms/" rel="noopener">condiciones de responsable a responsable de la UE</a> y la <a href="https://policies.google.com/privacy" rel="noopener">política de privacidad de Google</a>.</li>
+    <li><strong>Google Play (compras):</strong> si compras BlindNote Plus, Google Play es el vendedor y trata el pago y los datos de facturación con <a href="https://policies.google.com/privacy" rel="noopener">su propia política de privacidad</a>. No recibimos tus datos de pago. La integración de Google Play con Firebase envía a Analytics los ingresos de la compra solo si has aceptado las estadísticas.</li>
   </ul>
   <p>Si nos escribes, el correo pasa además por estos servicios:</p>
   <ul>

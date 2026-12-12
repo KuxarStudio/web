@@ -8,14 +8,14 @@ import { route } from '../../i18n';
   routeKey="blindnoteTerms"
   title="Condiciones de uso de BlindNote | Kuxar Studio"
   heading="Condiciones de uso de BlindNote"
-  description="Condiciones de uso de la app BlindNote: requisitos, uso privado con Spotify, licencia, anuncios, catálogo y responsabilidad."
-  updated="26 de noviembre de 2026"
+  description="Condiciones de uso de la app BlindNote: requisitos, uso privado con Spotify, licencia, anuncios, BlindNote Plus, catálogo y responsabilidad."
+  updated="12 de diciembre de 2026"
 >
   <p>Estas condiciones regulan el uso de <strong>BlindNote</strong>, el concurso musical para Android en el que os pasáis el móvil por turnos para adivinar el artista, el título y el año de la canción que suena en Spotify. Son las condiciones con las que te la ofrecemos, y puedes consultarlas en cualquier momento en esta página o desde <strong>Ajustes &gt; Información</strong>. Si no estás de acuerdo con ellas, no uses la app.</p>
 
   <h2>En resumen</h2>
   <ul>
-    <li>BlindNote es gratis, se financia con anuncios y no tiene compras.</li>
+    <li>BlindNote es gratis y se financia con anuncios. Si quieres, BlindNote Plus es una compra única, opcional, que desbloquea todas las temáticas de pago y quita los anuncios.</li>
     <li>Es para jugar en privado con tu gente. No la uses para poner música en bares, locales o eventos públicos: las condiciones de Spotify no lo permiten.</li>
     <li>BlindNote no incluye música. Necesitas la app de Spotify y cumplir sus condiciones.</li>
     <li>Debes tener al menos {BLINDNOTE_MIN_AGE} años.</li>
@@ -50,21 +50,32 @@ import { route } from '../../i18n';
   <p>El código, el diseño, los textos y la marca BlindNote son de Kuxar Studio.</p>
 
   <h2>5. Anuncios</h2>
-  <p>BlindNote es gratis porque muestra anuncios de Google AdMob, como mucho uno a pantalla completa antes del resultado de cada partida. Lo que se trata para mostrarlos y cómo cambiar tu elección se explica en la <a href={route('blindnotePrivacy', 'es')}>política de privacidad</a>. Los anuncios los eligen Google y los anunciantes, no nosotros; si pulsas uno, la web o app a la que lleva tiene sus propias condiciones.</p>
+  <p>BlindNote es gratis porque muestra anuncios de Google AdMob, como mucho uno a pantalla completa antes del resultado de cada partida. Lo que se trata para mostrarlos y cómo cambiar tu elección se explica en la <a href={route('blindnotePrivacy', 'es')}>política de privacidad</a>. Los anuncios los eligen Google y los anunciantes, no nosotros; si pulsas uno, la web o app a la que lleva tiene sus propias condiciones. Con BlindNote Plus no se muestran anuncios.</p>
 
-  <h2>6. El catálogo de canciones</h2>
+  <h2>6. BlindNote Plus</h2>
+  <p>Algunas temáticas son de pago. Puedes desbloquear cada una durante 24 horas viendo un anuncio con recompensa, o comprar <strong>BlindNote Plus</strong>, un pago único dentro de la app.</p>
+  <ul>
+    <li><strong>Qué incluye:</strong> acceso a todas las temáticas de pago, las que hay y las que se añadan, y ningún anuncio. No es una suscripción y no se renueva.</li>
+    <li><strong>Precio y pago:</strong> el precio se te muestra en tu moneda antes de comprar. La compra, el cobro y la factura los gestiona <strong>Google Play</strong>, con sus propias condiciones; nosotros no vemos los datos de tu tarjeta ni de tu pago.</li>
+    <li><strong>Reembolsos:</strong> los gestiona Google Play y se rigen por sus <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">normas de reembolso</a>. Si Google Play te reembolsa o anula la compra, BlindNote Plus deja de estar activo. Esto no limita los derechos que te reconoce la ley como consumidor.</li>
+    <li><strong>Tu cuenta de Google:</strong> la compra queda asociada a tu cuenta de Google, no a un móvil. La recuperas en otro móvil o tras reinstalar con «Restaurar compra» en Ajustes.</li>
+    <li><strong>Las temáticas dependen de terceros:</strong> cada temática usa una playlist pública de Spotify, que no controlamos. Una playlist puede cambiar, o dejar de estar disponible, y en ese caso podemos modificar o retirar la temática y sustituirla por otra. Si BlindNote deja de ofrecerse o una temática concreta deja de funcionar, lo anunciaremos en la medida de lo posible; esto no afecta a los derechos que tengas como consumidor.</li>
+    <li>BlindNote Plus es para uso personal y privado, igual que el resto de la app (sección 3).</li>
+  </ul>
+
+  <h2>7. El catálogo de canciones</h2>
   <p>Cada temática incluye una lista de canciones con su título, artista y año, que usamos para reconocer lo que suena y mostrar la solución. Los años proceden de bases de datos musicales abiertas y los hemos revisado, pero puede haber errores: si ves alguno, escríbenos. Los nombres de artistas y canciones pertenecen a sus titulares; BlindNote no incluye grabaciones, letras ni portadas.</p>
 
-  <h2>7. Disponibilidad y cambios en la app</h2>
+  <h2>8. Disponibilidad y cambios en la app</h2>
   <p>Trabajamos para que BlindNote funcione bien, pero puede haber interrupciones o errores, en especial si cambian Spotify o Android. Actualizamos la app para corregir errores, mejorar su funcionamiento, renovar las temáticas o adaptarla a cambios de Spotify, de Android o de la ley. Si una actualización cambia de forma importante cómo se juega, lo explicaremos en las novedades de la versión en Google Play. Si algún día dejamos de ofrecer BlindNote, lo anunciaremos con una antelación razonable.</p>
 
-  <h2>8. Responsabilidad</h2>
+  <h2>9. Responsabilidad</h2>
   <p>Respondemos de BlindNote según la ley, y nada en estas condiciones limita los derechos que te reconoce la normativa de protección de los consumidores. Lo que hagan por su cuenta Spotify, Google u otros servicios de terceros se rige por sus propias condiciones. Y si usas la app en contra de estas condiciones o de las de Spotify, por ejemplo en un local público, respondes tú de las consecuencias.</p>
 
-  <h2>9. Privacidad</h2>
+  <h2>10. Privacidad</h2>
   <p>Cómo tratamos tus datos se explica en la <a href={route('blindnotePrivacy', 'es')}>política de privacidad de BlindNote</a>.</p>
 
-  <h2>10. Cambios en estas condiciones</h2>
+  <h2>11. Cambios en estas condiciones</h2>
   <p>Solo cambiaremos estas condiciones por alguno de estos motivos:</p>
   <ul>
     <li>una función nueva o un cambio de la app que afecte a lo que dicen;</li>
@@ -73,10 +84,10 @@ import { route } from '../../i18n';
   </ul>
   <p>Cada cambio actualiza la fecha de arriba. Si es importante, lo publicaremos en esta página y en las novedades de la versión en Google Play, y no se aplicará hasta 30 días después. Si no estás de acuerdo, puedes dejar de usar BlindNote y desinstalarla.</p>
 
-  <h2>11. Ley aplicable</h2>
+  <h2>12. Ley aplicable</h2>
   <p>Estas condiciones se rigen por la ley española. Si eres consumidor, puedes reclamar ante los tribunales de tu domicilio y conservas la protección de las normas obligatorias de tu país de residencia.</p>
 
-  <h2>12. Contacto</h2>
+  <h2>13. Contacto</h2>
   <p><a href={`mailto:${LEGAL_EMAIL}`}>{LEGAL_EMAIL}</a></p>
   <p><small>Spotify es una marca de Spotify AB. Google, Android y AdMob son marcas de Google LLC.</small></p>
 </LegalPage>
