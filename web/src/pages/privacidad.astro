@@ -14,7 +14,7 @@ import Footer from '../components/Footer.astro';
       <div class="wrap">
         <div class="section-head">
           <h1>Política de Privacidad</h1>
-          <span class="section-num mono">Última actualización: 27/09/2026</span>
+          <span class="section-num mono">Última actualización: 20/12/2026</span>
         </div>
         <div class="legal-body">
           <p>Esta política explica qué datos trata Kuxar Studio a través de <strong>kuxarstudio.com</strong>, con qué finalidad y qué derechos tienes al respecto, conforme al Reglamento (UE) 2016/679 (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD).</p>
@@ -58,6 +58,8 @@ import Footer from '../components/Footer.astro';
             <li><strong>GitHub Pages</strong> (GitHub, Inc.) — alojamiento estático del sitio.</li>
             <li><strong>Cloudflare</strong> — enrutamiento del correo a <a href="mailto:admin@kuxarstudio.com">admin@kuxarstudio.com</a>.</li>
             <li><strong>Google Ireland Limited (Google Analytics 4)</strong> — analítica web, solo si aceptas las cookies.</li>
+            <li><strong>Cloudflare Workers y D1</strong> — servidor y base de datos de los juegos de aprendizaje (ver el apartado 12).</li>
+            <li><strong>GitHub</strong> — solo si eliges «Guardar con GitHub» en los juegos de aprendizaje (ver el apartado 12), y para leer repositorios públicos al verificar una misión.</li>
           </ul>
           <p>No se venden ni ceden datos a terceros con fines comerciales.</p>
 
@@ -79,7 +81,17 @@ import Footer from '../components/Footer.astro';
           <h2>11. Cambios en esta política</h2>
           <p>Podemos actualizar esta política para reflejar cambios legales o del propio sitio. La fecha de la última actualización aparece siempre en la cabecera de esta página.</p>
 
-          <h2>12. Contacto</h2>
+          <h2>12. Juegos de aprendizaje (<code>kuxarstudio.com/training</code>)</h2>
+          <p>Los juegos de aprendizaje, como AI Engineer Quest, funcionan sin cuenta y sin registro.</p>
+          <ul>
+            <li><strong>Tu partida</strong> se guarda en tu propio navegador (<code>localStorage</code>: claves que empiezan por <code>aiq:</code>). Es un dato técnico necesario para jugar.</li>
+            <li><strong>Métricas anónimas, solo si aceptas.</strong> Al entrar te preguntamos con dos botones iguales. Sin un sí no se envía ningún evento. Si aceptas, enviamos un número al azar, el día (UTC), el idioma y el mundo o la misión (por ejemplo «misión empezada» o «jefe completado»), y nada más: sin tu nombre, IP, cookies, textos ni direcciones. Lo usamos para saber si el juego sirve y mejorarlo. Puedes cambiarlo cuando quieras en Ajustes.</li>
+            <li><strong>Verificación de misiones.</strong> Para comprobar una misión puedes escribir la dirección de tu repositorio de GitHub o de tu web publicada. Nuestro servidor las lee para comprobar que cumplen lo pedido y las usa solo para eso: no las guardamos. Esto funciona igual si no aceptas las métricas.</li>
+            <li><strong>«Guardar con GitHub» (opcional).</strong> Si lo activas, iniciamos sesión con GitHub sin pedir permiso sobre tus repositorios. Guardamos tu número de usuario de GitHub y tu partida para que no la pierdas si cambias de dispositivo. Puedes desconectar un dispositivo o borrar tu copia desde Ajustes; también puedes pedirlo por correo.</li>
+          </ul>
+          <p>Estos datos se tratan en Cloudflare (Workers y D1). La base legal es tu consentimiento (métricas y «Guardar con GitHub») y la ejecución del servicio que pides (verificación de misiones).</p>
+
+          <h2>13. Contacto</h2>
           <p>Para cualquier duda sobre esta política o sobre tus datos: <a href="mailto:admin@kuxarstudio.com">admin@kuxarstudio.com</a>.</p>
         </div>
       </div>
