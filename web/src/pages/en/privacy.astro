@@ -15,7 +15,7 @@ import Footer from '../../components/Footer.astro';
       <div class="wrap">
         <div class="section-head">
           <h1>Privacy Policy</h1>
-          <span class="section-num mono">Last updated: 27/09/2026</span>
+          <span class="section-num mono">Last updated: 20/12/2026</span>
         </div>
         <div class="legal-body">
           <p><em>This is a courtesy translation. The <a href="/privacidad/" hreflang="es" lang="es">Spanish version</a> is the original and prevails in case of any discrepancy.</em></p>
@@ -60,6 +60,8 @@ import Footer from '../../components/Footer.astro';
             <li><strong>GitHub Pages</strong> (GitHub, Inc.) — static hosting of the site.</li>
             <li><strong>Cloudflare</strong> — email routing to <a href="mailto:admin@kuxarstudio.com">admin@kuxarstudio.com</a>.</li>
             <li><strong>Google Ireland Limited (Google Analytics 4)</strong> — web analytics, only if you accept cookies.</li>
+            <li><strong>Cloudflare Workers and D1</strong> — server and database of the learning games (see section 12).</li>
+            <li><strong>GitHub</strong> — only if you choose "Save with GitHub" in the learning games (see section 12), and to read public repositories when verifying a mission.</li>
           </ul>
           <p>Data is not sold or disclosed to third parties for commercial purposes.</p>
 
@@ -81,7 +83,17 @@ import Footer from '../../components/Footer.astro';
           <h2>11. Changes to this policy</h2>
           <p>We may update this policy to reflect legal changes or changes to the site itself. The date of the latest update always appears in the header of this page.</p>
 
-          <h2>12. Contact</h2>
+          <h2>12. Learning games (<code>kuxarstudio.com/training</code>)</h2>
+          <p>The learning games, such as AI Engineer Quest, work without an account and without signing up.</p>
+          <ul>
+            <li><strong>Your game</strong> is saved in your own browser (<code>localStorage</code>: keys starting with <code>aiq:</code>). It is a technical item needed to play.</li>
+            <li><strong>Anonymous metrics, only if you accept.</strong> When you arrive we ask with two equal buttons. Without a yes, no event is sent. If you accept, we send a random number, the day (UTC), the language and the world or mission (for example "mission started" or "boss completed"), and nothing else: no name, IP, cookies, text or addresses. We use it to learn whether the game works and to improve it. You can change it at any time in Settings.</li>
+            <li><strong>Mission verification.</strong> To check a mission you can enter the address of your GitHub repository or of your published site. Our server reads them to check they meet the request and uses them only for that: we do not store them. This works the same if you do not accept the metrics.</li>
+            <li><strong>"Save with GitHub" (optional).</strong> If you turn it on, we sign you in with GitHub without asking for any permission over your repositories. We store your GitHub user number and your game so you do not lose it if you change device. You can disconnect a device or delete your copy from Settings; you can also ask by email.</li>
+          </ul>
+          <p>This data is processed on Cloudflare (Workers and D1). The legal basis is your consent (metrics and "Save with GitHub") and performance of the service you request (mission verification).</p>
+
+          <h2>13. Contact</h2>
           <p>For any question about this policy or your data: <a href="mailto:admin@kuxarstudio.com">admin@kuxarstudio.com</a>.</p>
         </div>
       </div>

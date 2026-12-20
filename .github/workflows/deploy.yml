@@ -64,6 +64,38 @@ jobs:
         working-directory: web
         run: npm run audit
 
+      # --- Juego de aprendizaje: kuxarstudio.com/training/ ---
+      # Se compila desde el repo KuxarStudio/training en la etiqueta de la variable TRAINING_REF
+      # (p. ej. v0.1.0). Sin variable, la web se despliega como siempre y sin el juego.
+      # Si la variable existe y el juego falla, el job falla: no se despliega nada y sigue en
+      # línea la versión anterior (desplegar sin el juego haría desaparecer /training/).
+      # Mientras el repo del juego sea privado hace falta el secreto TRAINING_READ_TOKEN
+      # (token fine-grained de solo lectura, permiso Contents: read, solo sobre ese repo).
+      - name: Check out the game
+        if: vars.TRAINING_REF != ''
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: KuxarStudio/training
+          ref: ${{ vars.TRAINING_REF }}
+          token: ${{ secrets.TRAINING_READ_TOKEN || github.token }}
+          path: training
+          persist-credentials: false
+
+      - name: Build the game
+        if: vars.TRAINING_REF != ''
+        working-directory: training
+        run: |
+          npm ci
+          npm run build:site
+
+      - name: Add the game to the site
+        if: vars.TRAINING_REF != ''
+        run: |
+          mkdir -p web/dist/training
+          cp -r training/dist-site/. web/dist/training/
+          test -f web/dist/training/ai-engineer/index.html
+          test -f web/dist/training/en/ai-engineer/index.html
+
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         with:
           path: web/dist
