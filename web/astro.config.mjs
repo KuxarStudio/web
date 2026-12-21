@@ -102,6 +102,8 @@ export default defineConfig({
     }),
   ],
   redirects: {
+    // La portada inglesa de los juegos vivió unos días aquí.
+    '/training/en/': '/en/training/',
     '/portfolio.html': '/portfolio/',
     '/devlog.html': '/devlog/',
     // Entradas retiradas (no reflejaban el trabajo real): redirigen al índice.

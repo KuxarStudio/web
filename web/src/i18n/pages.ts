@@ -18,6 +18,23 @@ export const projectsPage: Record<Lang, ListingCopy> = {
   },
 };
 
+export const trainingPage: Record<Lang, ListingCopy & { play: string }> = {
+  es: {
+    title: 'Aprende jugando | Kuxar Studio',
+    description: 'Juegos de Kuxar Studio para aprender haciendo. El primero, AI Engineer Quest: un RPG con misiones reales y mazmorras de repaso.',
+    h1: 'Aprende jugando',
+    intro: 'Juegos para aprender haciendo. Elige un curso.',
+    play: 'Jugar',
+  },
+  en: {
+    title: 'Learn by playing | Kuxar Studio',
+    description: 'Kuxar Studio games for learning by doing. First up, AI Engineer Quest: an RPG with real missions and review dungeons.',
+    h1: 'Learn by playing',
+    intro: 'Games for learning by doing. Pick a course.',
+    play: 'Play',
+  },
+};
+
 export const toolsPage: Record<Lang, ListingCopy> = {
   es: {
     title: 'Herramientas | Kuxar Studio',

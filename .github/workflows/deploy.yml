@@ -91,8 +91,10 @@ jobs:
       - name: Add the game to the site
         if: vars.TRAINING_REF != ''
         run: |
-          mkdir -p web/dist/training
-          cp -r training/dist-site/. web/dist/training/
+          # Solo los juegos: las portadas de /training/ son páginas de esta web.
+          mkdir -p web/dist/training/en
+          cp -r training/dist-site/ai-engineer web/dist/training/
+          cp -r training/dist-site/en/ai-engineer web/dist/training/en/
           test -f web/dist/training/ai-engineer/index.html
           test -f web/dist/training/en/ai-engineer/index.html
 

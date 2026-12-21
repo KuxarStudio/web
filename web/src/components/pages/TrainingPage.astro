@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../Header.astro';
+import Footer from '../Footer.astro';
+import type { Lang } from '../../i18n';
+import { trainingPage } from '../../i18n/pages';
+import { courses, coursePath } from '../../lib/training';
+import { breadcrumbForRoute } from '../../lib/schema';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const copy = trainingPage[lang];
+const jsonLd = breadcrumbForRoute(Astro.site!.origin, lang, 'training', copy.h1);
+---
+<BaseLayout title={copy.title} description={copy.description} lang={lang} routeKey="training" jsonLd={jsonLd}>
+  <Header lang={lang} routeKey="training" />
+  <main id="main">
+    <section class="section page-top">
+      <div class="wrap">
+        <div class="section-head">
+          <h1>{copy.h1}</h1>
+          <p>{copy.intro}</p>
+        </div>
+        <div class="tools">
+          {courses[lang].map((course) => (
+            <article class="tool">
+              <p class="project-meta"><b>{course.kind}</b></p>
+              <h2 translate="no">{course.title}</h2>
+              <p class="tool-desc">{course.description} {course.note}</p>
+              <div class="tool-actions">
+                <a class="btn btn-primary" href={coursePath(course.slug, lang)} aria-label={`${copy.play}: ${course.title}`}>{copy.play}</a>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer lang={lang} />
+</BaseLayout>

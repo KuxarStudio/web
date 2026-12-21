@@ -14,6 +14,7 @@ export interface Ui {
     webDesign: string;
     studio: string;
     devlog: string;
+    learn: string;
     contact: string;
     menu: string;
     toDark: string;
@@ -29,6 +30,7 @@ export interface Ui {
     webDesign: string;
     tools: string;
     devlog: string;
+    learn: string;
     studio: string;
     legal: string;
     privacy: string;
@@ -68,6 +70,7 @@ export const ui: Record<Lang, Ui> = {
       webDesign: 'Diseño web',
       studio: 'Estudio',
       devlog: 'Devlog',
+      learn: 'Aprende',
       contact: 'Escríbenos',
       menu: 'Menú',
       toDark: 'Cambiar a modo oscuro',
@@ -83,6 +86,7 @@ export const ui: Record<Lang, Ui> = {
       webDesign: 'Diseño web',
       tools: 'Herramientas',
       devlog: 'Devlog',
+      learn: 'Aprende',
       studio: 'Estudio',
       legal: 'Legal',
       privacy: 'Privacidad',
@@ -139,6 +143,7 @@ export const ui: Record<Lang, Ui> = {
       webDesign: 'Web design',
       studio: 'Studio',
       devlog: 'Devlog',
+      learn: 'Learn',
       contact: 'Contact',
       menu: 'Menu',
       toDark: 'Switch to dark mode',
@@ -154,6 +159,7 @@ export const ui: Record<Lang, Ui> = {
       webDesign: 'Web design',
       tools: 'Tools',
       devlog: 'Devlog',
+      learn: 'Learn',
       studio: 'Studio',
       legal: 'Legal',
       privacy: 'Privacy',
