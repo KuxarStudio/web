@@ -27,6 +27,7 @@ const links: NavLink[] = [
   { href: route('parte', lang), label: 'Parte', match: route('parte', lang), product: true },
   { href: `${home}#${t.ids.studio}`, label: t.header.studio },
   { href: route('devlog', lang), label: t.header.devlog, match: route('devlog', lang) },
+  { href: route('training', lang), label: t.header.learn, match: route('training', lang) },
   { href: `#${t.ids.contact}`, label: t.header.contact, cta: true },
 ];
 const isCurrent = (match?: string) => (match ? path.startsWith(match) : false);

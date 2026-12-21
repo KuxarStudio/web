@@ -1,8 +1,10 @@
 # Juegos de aprendizaje (`/training/`)
 
 `kuxarstudio.com/training/` lo sirve esta misma web: el despliegue compila el juego desde
-`KuxarStudio/training` y lo copia en `web/dist/training/` (portadas, `ai-engineer/` y
-`en/ai-engineer/`). El servidor del juego (Cloudflare Worker + D1) vive aparte en
+`KuxarStudio/training` y copia en `web/dist/training/` solo los juegos (`ai-engineer/` y
+`en/ai-engineer/`). Las portadas (`/training/` y `/en/training/`) son páginas de Astro y los
+cursos se listan en `web/src/lib/training.ts`; un curso nuevo necesita además su copia en
+`deploy.yml` y su ruta en la auditoría (`web/scripts/seo-audit/run.mjs`). El servidor del juego (Cloudflare Worker + D1) vive aparte en
 `training-api.kuxarstudio.com` y no se despliega desde aquí.
 
 ## Publicar o actualizar el juego

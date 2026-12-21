@@ -223,6 +223,16 @@ p{margin:0;text-wrap:pretty;}
   .headbar{gap:24px;}
   .head-actions{order:3;}
 }
+@media (min-width:900px){
+  .logo,.site-nav a{white-space:nowrap;}
+}
+/* Con siete enlaces, entre 900 y 1023 px hay que apretar para que todo quepa en una línea. */
+@media (min-width:900px) and (max-width:1023px){
+  .headbar{gap:8px;}
+  .site-nav ul{gap:0;}
+  .site-nav a{padding:0 7px;font-size:0.9rem;}
+  .site-nav a.nav-cta{margin-left:4px;padding:0 12px;}
+}
 @media (scripting:none){
   .menu-btn{display:none;}
   .site-nav{display:block;position:static;box-shadow:none;border:0;padding:0;background:none;}

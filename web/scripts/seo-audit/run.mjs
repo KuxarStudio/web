@@ -32,7 +32,9 @@ for (const f of files.filter((p) => p.endsWith('.html'))) {
   pages.set(fileToUrl(rel), parsePage(readFileSync(f, 'utf8')));
 }
 const staticFiles = new Set(files.map((f) => '/' + relative(dist, f).replace(/\\/g, '/')));
-const exists = (path) => staticFiles.has(path) || staticFiles.has(path.replace(/\/$/, '')) || pages.has(path);
+// Los juegos de /training/ no salen de Astro: el despliegue los copia después de auditar.
+const copiedAtDeploy = /^\/training\/(en\/)?ai-engineer\/$/;
+const exists = (path) => copiedAtDeploy.test(path) || staticFiles.has(path) || staticFiles.has(path.replace(/\/$/, '')) || pages.has(path);
 
 // Sitemap
 const sitemapXml = readdirSync(dist)
