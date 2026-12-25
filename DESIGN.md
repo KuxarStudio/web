@@ -58,6 +58,7 @@ el token, nunca el hex suelto.
 | `kaku` | `#f4e3dd` / `#8a2318` | `#2b1c1a` / `#ef8a7e` |
 | `blindnote` | `#7fc782` / `#0f3a14` | `#16301b` / `#9ad99c` |
 | `nadir` | `#16171b` / `#ffaa00` | `#221a07` / `#ffaa00` |
+| `nigirin` | `#e0e7ff` / `#3730a3` | `#1e1b4b` / `#a5b4fc` |
 
 Reglas:
 - Un producto nuevo = una línea `[data-product="slug"]` en claro y otra en
@@ -90,7 +91,7 @@ Reglas:
 
 Tipografía fina: `…` y no `...`; comillas tipográficas (“ ” o « »); los
 nombres de marca llevan `translate="no"` para que el traductor del navegador
-no los destroce (Kuxar Studio, Kaku!, BlindNote, Nadir, Parte).
+no los destroce (Kuxar Studio, Kaku!, BlindNote, Nadir, Nigirin, Parte).
 
 ## 4. Componentes
 
