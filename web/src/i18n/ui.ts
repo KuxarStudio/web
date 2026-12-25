@@ -46,6 +46,7 @@ export interface Ui {
     more: (name: string) => string;
     readDevlog: string;
     googlePlay: string;
+    webApp: string;
     appStore: string;
     steam: string;
     repo: string;
@@ -108,6 +109,7 @@ export const ui: Record<Lang, Ui> = {
       more: (name) => `Más sobre ${name} →`,
       readDevlog: 'Leer el devlog →',
       googlePlay: 'Descargar en Google Play',
+      webApp: 'Probar en el navegador',
       appStore: 'Descargar en App Store',
       steam: 'Ver en Steam',
       repo: 'Ver repositorio',
@@ -181,6 +183,7 @@ export const ui: Record<Lang, Ui> = {
       more: (name) => `More about ${name} →`,
       readDevlog: 'Read the devlog →',
       googlePlay: 'Get it on Google Play',
+      webApp: 'Try it in your browser',
       appStore: 'Download on the App Store',
       steam: 'View on Steam',
       repo: 'View repository',
