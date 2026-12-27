@@ -8,7 +8,7 @@ media:
   kind: "image"
   src: "/media/nigirin-inicio.webp"
   alt: "Nigirin en un móvil: la mascota, la meta diaria y la primera unidad de hiragana."
-webApp: "https://musubi-japones.vercel.app"
+webApp: "https://nigirin.kuxarstudio.com"
 featured: true
 order: 4
 en:
