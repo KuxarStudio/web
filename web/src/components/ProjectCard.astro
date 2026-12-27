@@ -15,7 +15,7 @@ interface Props {
 }
 const { project, featured = false, lang = 'es', headingLevel: Heading = 'h3' } = Astro.props;
 const t = ui[lang];
-const { title, category, status, description, stack, media, progress, googlePlay, appStore, steam, repo, devlog, page } =
+const { title, category, status, description, stack, media, progress, googlePlay, appStore, steam, webApp, repo, devlog, page } =
   localize(project.data, lang);
 const base = import.meta.env.BASE_URL;
 
@@ -26,9 +26,11 @@ const primaryLink = googlePlay
     ? { href: appStore, label: t.project.appStore }
     : steam
       ? { href: steam, label: t.project.steam }
-      : repo
-        ? { href: repo, label: t.project.repo }
-        : null;
+      : webApp
+        ? { href: webApp, label: t.project.webApp }
+        : repo
+          ? { href: repo, label: t.project.repo }
+          : null;
 const pageHref = page ? `${base}${page.replace(/^\//, '')}` : null;
 const devlogHref = devlog ? `${base}${devlog.replace(/^\//, '')}` : null;
 const mediaSrc = (src: string) => `${base}${src.replace(/^\//, '')}`;

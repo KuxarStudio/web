@@ -76,9 +76,11 @@
 [data-product="kaku"]{--product-bg:#f4e3dd;--product-ink:#8a2318;}
 [data-product="blindnote"]{--product-bg:#e6ddf5;--product-ink:#5b21b6;}
 [data-product="nadir"]{--product-bg:#16171b;--product-ink:#ffaa00;}
+[data-product="nigirin"]{--product-bg:#e0e7ff;--product-ink:#3730a3;}
 :root[data-theme="dark"] [data-product="kaku"]{--product-bg:#2b1c1a;--product-ink:#ef8a7e;}
 :root[data-theme="dark"] [data-product="blindnote"]{--product-bg:#2a1352;--product-ink:#ffd23f;}
 :root[data-theme="dark"] [data-product="nadir"]{--product-bg:#221a07;--product-ink:#ffaa00;}
+:root[data-theme="dark"] [data-product="nigirin"]{--product-bg:#1e1b4b;--product-ink:#a5b4fc;}
 @media (min-width:768px){
   :root{--gutter:24px;--header-h:68px;}
 }

@@ -39,6 +39,8 @@ const projects = defineCollection({
     googlePlay: z.url().optional(),
     appStore: z.url().optional(),
     steam: z.url().optional(),
+    /** App web que se usa en el navegador (sin tienda). */
+    webApp: z.url().optional(),
     /** Ruta interna a la página propia del proyecto (ficha SEO), si existe. */
     page: z.string().optional(),
     /** Ruta interna a la entrada de devlog más reciente del proyecto. */

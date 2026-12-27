@@ -102,6 +102,18 @@ projects:
     evidence_prompt: "Mide algo real de Nadir (p. ej. cuántas partidas dura de media subir la torre en tus pruebas) y cuéntalo en el devlog."
     outreach_ideas: ["itch.io", "comunidades de desarrollo indie en Godot", "listas de RPG tácticos para móvil"]
 
+  - id: nigirin
+    name: Nigirin
+    prefixes: ["/nigirin/", "/en/nigirin/"]   # aún sin página propia: solo ficha en /portfolio/
+    brand_terms: ["Nigirin", "kuxarstudio"]
+    questions:
+      es:
+        - "app gratis para aprender japonés desde cero en español sin instalar nada"
+      en:
+        - "free web app for Spanish speakers to learn Japanese from scratch"
+    evidence_prompt: "Cuenta algo real de Nigirin (p. ej. cuántos ejercicios generados por IA se descartan por erróneos) con datos de tus pruebas."
+    outreach_ideas: ["AlternativeTo", "comunidades de estudiantes de japonés (respetando sus normas de autopromoción)"]
+
   - id: pdf-blender
     name: PDF-Blender
     prefixes: ["/herramientas/", "/en/tools/"]
